@@ -1,0 +1,12 @@
+1. Trabajo realizado
+	· Se han completado todos los apartados desde el tema 3 al tema 18.
+	· Se han aplicado los estilos CSS correspondientes.
+	· HTMLs creados:
+		index, artistas, entradas, galería, horarios, contacto y propuestas
+	· CSS creado:
+		estilos
+	· Se ha revisado con el validador de errores cada archivo.
+	
+
+2. Trabajo pendiente
+	· No queda ningún apartado pendiente.

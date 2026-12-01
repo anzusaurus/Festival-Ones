@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Comprar y ver precio de las entradas.">
+    <title> Entradas · Festival ONES </title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <div class="contenedor"> 
+    <header class="cabecera-sitio">
+        <nav aria-label="principal">
+           <details class="menu-movil" open>
+                <summary>Menú</summary>
+                <ul>
+                    <li><a href="index.html"> <img src="img/logo-ones.svg" alt="Festival ONES · Inicio" width="320" height="84"> </a></li>
+                    <li><a href="artistas.html">Artistas</a></li>
+                    <li><a href="horarios.html">Horarios</a></li>
+                    <li><a href="entradas.html" aria-current="page"> Entradas </a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="propuestas.html"> Propuestas </a></li>
+                </ul>
+           </details>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <h1> Comprar entradas </h1>
+
+        <h2>Índice</h2>
+
+            <ul>
+                <li><a href="#abono"> Abono 3 días </a></li>
+                <li><a href="#reducido"> Abono reducido </a></li>
+                <li><a href="#viernes"> Entrada día · viernes </a></li>
+                <li><a href="#sabado"> Entrada día · sábado </a></li>
+                <li><a href="#domingo"> Entrada día · domingo </a></li>
+                <li><a href="#acompanante"> Acompañante PMR </a></li>
+            </ul>
+
+        <h2> Tipos de entrada </h2>
+
+        <div class="entradas-layout">
+
+        <div class="tabla-scroll">
+            <table>
+                <caption> Tipos de entrada </caption>
+                <thead>
+                    <tr>
+                        <th scope="col"> Tipo </th>
+                        <th scope="col"> Precio </th>
+                        <th scope="col"> Incluye </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row" id="abono"> Abono 3 días </th>
+                        <td> 78 € </td>
+                        <td> Acceso los tres días, vaso reutilizable y programa impreso </td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="reducido"> Abono 3 días reducido </th>
+                        <td> 58 € </td>
+                        <td> Lo mismo. Para menores de 26 años, personas desempleadas y mayores de 65 </td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="viernes"> Entrada día · viernes </th>
+                        <td> <s> 35 € </s> </td>
+                        <td> Acceso el viernes 17 (AGOTADA) </td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="sabado"> Entrada día · sábado </th>
+                        <td> 35 € </td>
+                        <td> Acceso el sábado 18 </td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="domingo"> Entrada día · domingo </th>
+                        <td> 30 € </td>
+                        <td> Acceso el domingo 19 </td>
+                    </tr>
+                    <tr>
+                        <th scope="row" id="acompanante"> Acompañante PMR </th>
+                        <td> 0 € </td>
+                        <td> Gratuita acreditando la necesidad de acompañamiento </td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3"> <small>Precios con <abbr title="Impuesto sobre el Valor Añadido">IVA</abbr> incluido. Se añade un cargo de gestión de 1,50 € por entrada.</small> </td>
+                    </tr>
+
+                </tfoot>
+            </table>
+        </div>
+
+        <section>
+            <h2> Condiciones </h2>
+
+                <p> Las entradas son nominativas. Hay que presentar el código QR junto con un documento de identidad. No se admiten devoluciones salvo cancelación del festival. En caso de cambio de cartel no se devuelve el importe, siempre que se mantenga al menos el setenta por ciento de la programación anunciada. </p>
+                <p> Menores de 16 años deben acceder acompañados de una persona adulta responsable. Menores de 12 años entran gratis por el acceso sur. </p>
+        </section>
+
+        </div>
+        <a href="#contenido" class="volver-arriba" aria-label="Volver al principio">↑</a>
+    </main>
+
+    <footer class="pie-sitio">
+        <p> Festival ONES · Asociación Cultural Mar de Fondo · G-00000000 </p>
+        <p> Playa de la Almadraba, Cap de l'Horta </p>
+        <p> <a href="mailto:hola@festivalones.example"> hola@festivalones.example </a> </p>
+        <p> <a href="tel:+34900123456">900 123 456 </a> </p>
+        <p> Organiza la Asociación Cultural Mar de Fondo con el apoyo del Ayuntamiento y la Diputación. </p>
+        
+        <ul class="pie-legal">
+            <li> Aviso legal </li>
+            <li> Política de privacidad  </li>
+            <li> Política de cookies </li>
+            <li> Contacto </li>
+        </ul>
+    </footer>
+    </div>
+</body>
+</html>
